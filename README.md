@@ -45,16 +45,16 @@ My combination of computer science, cognitive science, and psychology shapes how
 
 <h2 align="center">Technical Skills</h2>
 
-<div align="center">
+<div>
 <table>
   <tr>
-    <td align="center" valign="middle" width="350">
+    <td width="350">
       <h3>Frontend</h3>
       <br>
       <img src="https://skillicons.dev/icons?i=html,css,js,ts,react&perline=5" />
       <br><br>
     </td>
-    <td align="center" valign="middle" width="350">
+    <td width="350">
       <h3>Backend</h3>
       <br>
       <img src="https://skillicons.dev/icons?i=python,java,c,flask,django,postgres,mysql&perline=4" />
@@ -62,7 +62,7 @@ My combination of computer science, cognitive science, and psychology shapes how
     </td>
   </tr>
   <tr>
-    <td align="center" valign="middle">
+    <td>
       <h3>Platforms</h3>
       <br>
       <img src="https://skillicons.dev/icons?i=github,gcp" />
@@ -74,7 +74,7 @@ My combination of computer science, cognitive science, and psychology shapes how
       <img src="https://img.shields.io/badge/Grok-000000?style=for-the-badge" />
       <br><br>
     </td>
-    <td align="center" valign="middle">
+    <td>
       <h3>Others</h3>
       <br>
       <img src="https://skillicons.dev/icons?i=git,figma" />
