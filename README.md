@@ -92,15 +92,7 @@ This experience is directly relevant to IT support: I have seen enterprise help 
 
 ### Programming and Development
 
-- Python
-- Java
-- JavaScript
-- SQL
-- HTML and CSS
-- React
-- Django
-- Flask
-- Git and GitHub
+[![My Skills](https://skillicons.dev/icons?i=py,java,js,mysql,html,css,react,django,flask,git,github)](https://skillicons.dev)
 
 ### IT Areas I Am Building Hands-On Experience In
 
