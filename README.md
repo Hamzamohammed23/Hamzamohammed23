@@ -43,29 +43,51 @@ My combination of computer science, cognitive science, and psychology shapes how
 
 ## Technical Skills
 
-### Frontend
+<h2 align="center">Technical Skills</h2>
 
-[![Frontend](https://skillicons.dev/icons?i=html,css,js,ts,react)](https://skillicons.dev)
+<div align="center">
+<table>
+  <tr>
+    <td align="center" valign="middle" width="700">
+      <h3>Frontend</h3>
+      <img src="https://skillicons.dev/icons?i=html,css,js,ts,react" alt="Frontend Skills" />
+      <br><br>
+    </td>
+  </tr>
 
-### Backend
+  <tr>
+    <td align="center" valign="middle" width="700">
+      <h3>Backend</h3>
+      <img src="https://skillicons.dev/icons?i=python,java,c,flask,django,postgres,mysql" alt="Backend Skills" />
+      <br><br>
+    </td>
+  </tr>
 
-[![Backend](https://skillicons.dev/icons?i=python,java,c,flask,django,postgres,mysql)](https://skillicons.dev)
+  <tr>
+    <td align="center" valign="middle" width="700">
+      <h3>Platforms</h3>
+      <img src="https://skillicons.dev/icons?i=github,gcp" alt="Platforms" />
+      <br><br>
+      <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge" />
+      <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" />
+      <img src="https://img.shields.io/badge/ChatGPT-412991?style=for-the-badge" />
+      <img src="https://img.shields.io/badge/Grok-000000?style=for-the-badge" />
+      <br><br>
+    </td>
+  </tr>
 
-### Platforms
-
-[![Platforms](https://skillicons.dev/icons?i=github,gcp)](https://skillicons.dev)
-
-![Cursor](https://img.shields.io/badge/Cursor-000000?style=for-the-badge)
-![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
-![ChatGPT](https://img.shields.io/badge/ChatGPT-412991?style=for-the-badge)
-![Grok](https://img.shields.io/badge/Grok-000000?style=for-the-badge)
-
-### Others
-
-[![Other Skills](https://skillicons.dev/icons?i=git,figma)](https://skillicons.dev)
-
-![FigJam](https://img.shields.io/badge/FigJam-9747FF?style=for-the-badge&logo=figma&logoColor=white)
-![Microsoft 365](https://img.shields.io/badge/Microsoft_365-D83B01?style=for-the-badge)
+  <tr>
+    <td align="center" valign="middle" width="700">
+      <h3>Others</h3>
+      <img src="https://skillicons.dev/icons?i=git,figma" alt="Other Skills" />
+      <br><br>
+      <img src="https://img.shields.io/badge/FigJam-9747FF?style=for-the-badge&logo=figma&logoColor=white" />
+      <img src="https://img.shields.io/badge/Microsoft_365-D83B01?style=for-the-badge" />
+      <br><br>
+    </td>
+  </tr>
+</table>
+</div>
 
 ### IT Areas I Am Building Hands-On Experience In
 
