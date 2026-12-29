@@ -48,47 +48,44 @@ My combination of computer science, cognitive science, and psychology shapes how
 <div align="center">
 <table>
   <tr>
-    <td align="center" valign="middle" width="700">
+    <td align="center" valign="middle" width="350">
       <h3>Frontend</h3>
-      <img src="https://skillicons.dev/icons?i=html,css,js,ts,react" alt="Frontend Skills" />
+      <br>
+      <img src="https://skillicons.dev/icons?i=html,css,js,ts,react&perline=5" />
       <br><br>
     </td>
-  </tr>
-
-  <tr>
-    <td align="center" valign="middle" width="700">
+    <td align="center" valign="middle" width="350">
       <h3>Backend</h3>
-      <img src="https://skillicons.dev/icons?i=python,java,c,flask,django,postgres,mysql" alt="Backend Skills" />
+      <br>
+      <img src="https://skillicons.dev/icons?i=python,java,c,flask,django,postgres,mysql&perline=4" />
       <br><br>
     </td>
   </tr>
-
   <tr>
-    <td align="center" valign="middle" width="700">
+    <td align="center" valign="middle">
       <h3>Platforms</h3>
-      <img src="https://skillicons.dev/icons?i=github,gcp" alt="Platforms" />
+      <br>
+      <img src="https://skillicons.dev/icons?i=github,gcp" />
       <br><br>
       <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge" />
-      <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" />
+      <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude" />
+      <br>
       <img src="https://img.shields.io/badge/ChatGPT-412991?style=for-the-badge" />
       <img src="https://img.shields.io/badge/Grok-000000?style=for-the-badge" />
       <br><br>
     </td>
-  </tr>
-
-  <tr>
-    <td align="center" valign="middle" width="700">
+    <td align="center" valign="middle">
       <h3>Others</h3>
-      <img src="https://skillicons.dev/icons?i=git,figma" alt="Other Skills" />
+      <br>
+      <img src="https://skillicons.dev/icons?i=git,figma" />
       <br><br>
-      <img src="https://img.shields.io/badge/FigJam-9747FF?style=for-the-badge&logo=figma&logoColor=white" />
+      <img src="https://img.shields.io/badge/FigJam-9747FF?style=for-the-badge&logo=figma" />
       <img src="https://img.shields.io/badge/Microsoft_365-D83B01?style=for-the-badge" />
       <br><br>
     </td>
   </tr>
 </table>
 </div>
-
 ### IT Areas I Am Building Hands-On Experience In
 
 - Windows and Windows Server administration
