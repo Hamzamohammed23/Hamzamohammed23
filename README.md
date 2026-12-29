@@ -41,34 +41,7 @@ My combination of computer science, cognitive science, and psychology shapes how
 
 ### Programming and Development
 
-## Technical Skills
-
-<h2 align="center">Technical Skills</h2>
-
-<div align="center">
-<table>
-  <tr>
-    <td align="center" valign="middle" width="240">
-      <h3>Frontend</h3>
-      <br>
-      <img src="https://skillicons.dev/icons?i=html,css,js,ts,react&perline=3" />
-      <br><br>
-    </td>
-    <td align="center" valign="middle" width="240">
-      <h3>Backend</h3>
-      <br>
-      <img src="https://skillicons.dev/icons?i=python,java,c,flask,django,postgres,mysql&perline=3" />
-      <br><br>
-    </td>
-    <td align="center" valign="middle" width="240">
-      <h3>Others</h3>
-      <br>
-      <img src="https://skillicons.dev/icons?i=git,github,gcp,figma&perline=3" />
-      <br><br>
-    </td>
-  </tr>
-</table>
-</div>
+[![Skills](https://skillicons.dev/icons?i=html,css,js,ts,react,python,java,c,flask,django,postgres,mysql,git,github,gcp,figma&perline=8)](https://skillicons.dev)
 
 ### IT Areas I Am Building Hands-On Experience In
 
