@@ -8,14 +8,6 @@
 
 ---
 
-## About Me
-
-I am a Macalester College graduate with a B.A. in Computer Science, a concentration in Cognitive Science, and a minor in Psychology. My background sits at the intersection of technology, human behavior, customer support, and security operations.
-
-I am building a career in information technology because I enjoy understanding how systems work, identifying why they fail, and helping people get back to work when technology becomes an obstacle. My experience in enterprise product design, user research, retail technology, and physical security has taught me that good IT support requires more than technical knowledge. It requires clear communication, careful documentation, sound judgment around access and risk, and the ability to stay calm when a user is frustrated or an issue is urgent.
-
-This GitHub account is where I document my transition into IT through hands-on labs and practical projects. Rather than only listing technologies I have studied, I use these repositories to show how I configure systems, troubleshoot problems, document incidents, and explain the reasoning behind each solution.
-
 ## What I Bring to IT Support
 
 - **Technical foundation:** Computer science education covering programming, algorithms, data structures, databases, operating systems concepts, and software development.
@@ -24,20 +16,6 @@ This GitHub account is where I document my transition into IT through hands-on l
 - **Security awareness:** Asset protection and security operations experience involving incident documentation, access awareness, observation, escalation, and protecting people and property.
 - **Systems thinking:** A habit of looking beyond the immediate symptom to understand the process, permissions, configuration, or human factors that caused the issue.
 - **Documentation:** Experience turning research, workflows, and technical decisions into material that other people can understand and act on.
-
-## Education
-
-### Macalester College — Saint Paul, Minnesota
-
-**B.A. Computer Science**
-Concentration in Cognitive Science · Minor in Psychology
-Graduated May 2026
-
-- Posse Leadership Scholar
-- UNCF/3M Scholar
-- Founding Treasurer, Macalester chapter of the National Society of Black Engineers
-
-My combination of computer science, cognitive science, and psychology shapes how I approach technology. I am interested not only in whether a system functions, but also in whether people can understand it, trust it, and use it successfully under real working conditions.
 
 ### Programming and Development
 
@@ -81,18 +59,3 @@ My approach to a support issue is:
 6. **Verify with the user:** Confirm that the original task works, not merely that the error message disappeared.
 7. **Document the resolution:** Record the cause, solution, and prevention steps so the next technician does not have to start from zero.
 8. **Escalate with evidence:** If another team is needed, provide logs, screenshots, tests performed, business impact, and what has already been ruled out.
-
-## Career Direction
-
-I am seeking entry-level opportunities in:
-
-- IT Support Specialist
-- Desktop Support Technician
-- Service Desk Analyst
-- End-User Support Specialist
-- IT Operations Support
-- Technical Support Specialist
-
-Long term, I want to grow from front-line support into systems administration, identity and access management, IT operations, or security operations. My goal is to become the kind of technician who understands both the infrastructure and the people depending on it.
-
-> I am building this account project by project, with each repository serving as evidence of what I can configure, troubleshoot, document, and explain.
