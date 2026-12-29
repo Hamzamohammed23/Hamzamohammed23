@@ -2,7 +2,7 @@
 
 ### IT Support | Desktop Support | Service Desk | End-User Support
 
-**Saint Paul, Minnesota**
+**Twin Cities, Minnesota**
 
 [GitHub Projects](https://github.com/Hamzamohammed23?tab=repositories)
 
