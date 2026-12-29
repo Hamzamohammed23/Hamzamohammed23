@@ -86,6 +86,7 @@ My combination of computer science, cognitive science, and psychology shapes how
   </tr>
 </table>
 </div>
+
 ### IT Areas I Am Building Hands-On Experience In
 
 - Windows and Windows Server administration
