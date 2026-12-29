@@ -39,57 +39,6 @@ Graduated May 2026
 
 My combination of computer science, cognitive science, and psychology shapes how I approach technology. I am interested not only in whether a system functions, but also in whether people can understand it, trust it, and use it successfully under real working conditions.
 
-## Professional Background
-
-### Security Officer — Best Buy Headquarters w/ GardaWorld
-
-**October 2026–Present**
-
-- Monitor facilities and respond to security concerns during overnight shifts.
-- Document incidents and communicate relevant information clearly for follow-up.
-- Exercise judgment around access, safety, escalation, and unusual activity.
-- Work independently while remaining accountable for accurate reporting and consistent procedures.
-
-### UX Design Intern — Amazon
-
-**May 2025–September 2025 · Seattle, Washington**
-
-- Worked on enterprise employee-support experiences within People eXperience Technology.
-- Studied how employees searched for help and where existing support workflows created friction.
-- Designed and prototyped clearer self-service pathways for employee questions and support needs.
-- Collaborated across design, product, research, and engineering perspectives.
-- Learned how internal tools, permissions, information architecture, and support operations affect thousands of employees.
-
-This experience is directly relevant to IT support: I have seen enterprise help systems from the perspective of the employee trying to solve a problem, not only from the perspective of the team maintaining the system.
-
-### Security Specialist — Target
-
-**May 2024–April 2026 · West Saint Paul, Minnesota**
-
-- Supported asset protection operations in a high-volume retail environment.
-- Observed and documented incidents, identified patterns, and escalated concerns appropriately.
-- Interacted with guests and team members during sensitive or high-pressure situations.
-- Developed a practical understanding of loss prevention, access control, surveillance, evidence, and procedural consistency.
-
-### User Research Intern — City of Saint Paul
-
-**October 2023–December 2023**
-
-- Conducted user research with approximately 15 participants.
-- Used methods including interviews and card sorting to understand how residents organized and searched for information.
-- Translated research findings into information-architecture recommendations.
-- Practiced asking diagnostic questions, listening for underlying needs, and separating reported symptoms from root causes.
-
-### Customer Experience Specialist — Best Buy
-
-**August 2021–February 2022**
-
-- Helped customers understand consumer technology and choose products based on their needs.
-- Explained technical features in plain language.
-- Developed patience and communication skills while assisting customers with different levels of technical confidence.
-
-## Technical Skills
-
 ### Programming and Development
 
 [![My Skills](https://skillicons.dev/icons?i=py,java,js,mysql,html,css,react,django,flask,git,github)](https://skillicons.dev)
