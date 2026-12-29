@@ -8,6 +8,10 @@
 
 ---
 
+### Programming and Development
+
+[![Skills](https://skillicons.dev/icons?i=html,css,js,ts,react,python,java,c,flask,django,postgres,mysql,git,github,gcp,figma&perline=8)](https://skillicons.dev)
+
 ## What I Bring to IT Support
 
 - **Technical foundation:** Computer science education covering programming, algorithms, data structures, databases, operating systems concepts, and software development.
@@ -16,10 +20,6 @@
 - **Security awareness:** Asset protection and security operations experience involving incident documentation, access awareness, observation, escalation, and protecting people and property.
 - **Systems thinking:** A habit of looking beyond the immediate symptom to understand the process, permissions, configuration, or human factors that caused the issue.
 - **Documentation:** Experience turning research, workflows, and technical decisions into material that other people can understand and act on.
-
-### Programming and Development
-
-[![Skills](https://skillicons.dev/icons?i=html,css,js,ts,react,python,java,c,flask,django,postgres,mysql,git,github,gcp,figma&perline=8)](https://skillicons.dev)
 
 ### IT Areas I Am Building Hands-On Experience In
 
@@ -34,8 +34,6 @@
 - Printer, mapped-drive, email-profile, and endpoint troubleshooting
 - PowerShell and Python automation for repetitive IT tasks
 - ITIL incident-management and service-request concepts
-
-I distinguish between skills I already use and technologies I am actively learning. The projects below are how I am turning that learning into documented, reviewable work.
 
 ## IT Projects
 
