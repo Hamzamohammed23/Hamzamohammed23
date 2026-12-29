@@ -41,7 +41,7 @@ My combination of computer science, cognitive science, and psychology shapes how
 
 ## Professional Background
 
-### Security Officer — Whelan Security / GardaWorld
+### Security Officer — Best Buy Headquarters w/ GardaWorld
 
 **October 2026–Present**
 
