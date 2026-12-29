@@ -128,17 +128,6 @@ I distinguish between skills I already use and technologies I am actively learni
 | [IT Automation Toolkit](https://github.com/YOUR_GITHUB_USERNAME/it-automation-toolkit) | Planned | PowerShell and Python scripts for user provisioning, account checks, system reporting, and repetitive support tasks |
 | [Endpoint Support Documentation Library](https://github.com/YOUR_GITHUB_USERNAME/endpoint-support-documentation) | Planned | Repeatable troubleshooting guides for printers, Outlook profiles, mapped drives, account lockouts, software installation, and common Windows issues |
 
-Each project repository will include:
-
-- The problem or business scenario being simulated
-- A diagram of the environment
-- Configuration steps and screenshots
-- Problems encountered during setup
-- Troubleshooting decisions and root-cause analysis
-- Final results
-- Lessons learned
-- Resume-ready skills demonstrated by the project
-
 ## How I Troubleshoot
 
 My approach to a support issue is:
