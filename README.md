@@ -65,10 +65,6 @@ My combination of computer science, cognitive science, and psychology shapes how
       <br>
       <img src="https://skillicons.dev/icons?i=git,github,gcp,figma&perline=3" />
       <br><br>
-      <img src="https://img.shields.io/badge/FigJam-9747FF?style=for-the-badge&logo=figma&logoColor=white" />
-      <br>
-      <img src="https://img.shields.io/badge/Microsoft_365-D83B01?style=for-the-badge" />
-      <br><br>
     </td>
   </tr>
 </table>
