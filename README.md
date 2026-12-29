@@ -41,7 +41,31 @@ My combination of computer science, cognitive science, and psychology shapes how
 
 ### Programming and Development
 
-[![My Skills](https://skillicons.dev/icons?i=py,java,js,mysql,html,css,react,django,flask,git,github)](https://skillicons.dev)
+## Technical Skills
+
+### Frontend
+
+[![Frontend](https://skillicons.dev/icons?i=html,css,js,ts,react)](https://skillicons.dev)
+
+### Backend
+
+[![Backend](https://skillicons.dev/icons?i=python,java,c,flask,django,postgres,mysql)](https://skillicons.dev)
+
+### Platforms
+
+[![Platforms](https://skillicons.dev/icons?i=github,gcp)](https://skillicons.dev)
+
+![Cursor](https://img.shields.io/badge/Cursor-000000?style=for-the-badge)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
+![ChatGPT](https://img.shields.io/badge/ChatGPT-412991?style=for-the-badge)
+![Grok](https://img.shields.io/badge/Grok-000000?style=for-the-badge)
+
+### Others
+
+[![Other Skills](https://skillicons.dev/icons?i=git,figma)](https://skillicons.dev)
+
+![FigJam](https://img.shields.io/badge/FigJam-9747FF?style=for-the-badge&logo=figma&logoColor=white)
+![Microsoft 365](https://img.shields.io/badge/Microsoft_365-D83B01?style=for-the-badge)
 
 ### IT Areas I Am Building Hands-On Experience In
 
