@@ -45,43 +45,28 @@ My combination of computer science, cognitive science, and psychology shapes how
 
 <h2 align="center">Technical Skills</h2>
 
-<h2 align="center">Technical Skills</h2>
-
-<div>
+<div align="center">
 <table>
   <tr>
-    <td valign="middle" width="350">
+    <td align="center" valign="middle" width="240">
       <h3>Frontend</h3>
       <br>
-      <img src="https://skillicons.dev/icons?i=html,css,js,ts,react&perline=5" />
+      <img src="https://skillicons.dev/icons?i=html,css,js,ts,react&perline=3" />
       <br><br>
     </td>
-    <td align="center" valign="middle" width="350">
+    <td align="center" valign="middle" width="240">
       <h3>Backend</h3>
       <br>
-      <img src="https://skillicons.dev/icons?i=python,java,c,flask,django,postgres,mysql&perline=4" />
+      <img src="https://skillicons.dev/icons?i=python,java,c,flask,django,postgres,mysql&perline=3" />
       <br><br>
     </td>
-  </tr>
-  <tr>
-    <td align="center" valign="middle">
-      <h3>Platforms</h3>
-      <br>
-      <img src="https://skillicons.dev/icons?i=github,gcp" />
-      <br><br>
-      <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge" />
-      <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude" />
-      <br>
-      <img src="https://img.shields.io/badge/ChatGPT-412991?style=for-the-badge" />
-      <img src="https://img.shields.io/badge/Grok-000000?style=for-the-badge" />
-      <br><br>
-    </td>
-    <td align="center" valign="middle">
+    <td align="center" valign="middle" width="240">
       <h3>Others</h3>
       <br>
-      <img src="https://skillicons.dev/icons?i=git,figma" />
+      <img src="https://skillicons.dev/icons?i=git,github,gcp,figma&perline=3" />
       <br><br>
-      <img src="https://img.shields.io/badge/FigJam-9747FF?style=for-the-badge&logo=figma" />
+      <img src="https://img.shields.io/badge/FigJam-9747FF?style=for-the-badge&logo=figma&logoColor=white" />
+      <br>
       <img src="https://img.shields.io/badge/Microsoft_365-D83B01?style=for-the-badge" />
       <br><br>
     </td>
